@@ -6,6 +6,8 @@ import os
 import openai
 
 
+import utils.transport
+import utils.session
 app = Flask(__name__)
 
 g = Github(login_or_token=os.getenv("GITHUB_API_KEY"))

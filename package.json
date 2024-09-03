@@ -8,6 +8,6 @@
   },
   "scripts": {
     "tw": "npx tailwindcss -i ./static/css/src/style.css -o ./static/css/output/style.css --watch",
-    "dev": "flask --debug run"
+    "dev": "node init && flask --debug run"
   }
 }
